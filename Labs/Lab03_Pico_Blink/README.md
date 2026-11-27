@@ -19,6 +19,7 @@ My first program on the **Raspberry Pi Pico (RP2040)**, the board I soldered on 
 ---
 
 ## Circuit
+![Pico blink circuit](Pico_Blink_Schematic.png)
 
 ```
 GP15 → 1kΩ resistor → LED long leg (+)
